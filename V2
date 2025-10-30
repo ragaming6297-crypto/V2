@@ -1,0 +1,16 @@
+{
+  "showDialog": true,
+  "appVersionCode": 1,
+  "V1 PATCHED UPDATE NOW.",
+  "updateButtonText": "Update",
+  "updateButtonLink": "https://telegram.me/+B53vnFYTo0cwMDI1",
+  "updateButtonGradientStartColor": "#1E88E5",
+  "updateButtonGradientEndColor": "#64B5F6",
+  "cancelButtonText": "Cancel",
+  "cancelClosesApp": true,
+  "cancelButtonGradientStartColor": "#1E88E5",
+  "cancelButtonGradientEndColor": "#64B5F6",
+  "textGradientStartColor": "#1E88E5",
+  "textGradientEndColor": "#64B5F6",
+  "dialogBackgroundColor": "#FFFFFF"
+}
